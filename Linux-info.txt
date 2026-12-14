@@ -164,6 +164,13 @@ Ubuntu snap                               Debian deb/apt
 Verwijder ~/snap
 
 
+VM SIZE
+=======
+Server   20GB
+Desktop  30GB
+Kali     50GB
+
+
 VERIFYING SHIM SBAT DATA / SBAT SELF-CHECK FAILED: SECURITY POLICY VIOLATION
 ============================================================================
 Disable Secure Boot, boot into Ubuntu and run:

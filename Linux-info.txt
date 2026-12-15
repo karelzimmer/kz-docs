@@ -94,7 +94,7 @@ Debian-gebaseerd systeem kunt u het volgende proberen:
    sudo dpkg --configure --pending
    sudo apt-get update --fix-missing
    sudo apt-get install --fix-broken
-Op een Red Hat of Red Hat-gebaseerd systeem probeer het volgende:
+Op een Fedora of Fedora-gebaseerd systeem probeer het volgende:
    sudo dnf clean all
    sudo dnf makecache
 /
@@ -104,7 +104,7 @@ you can try the following:
    sudo dpkg --configure --pending
    sudo apt-get update --fix-missing
    sudo apt-get install --fix-broken
-On a Red Hat or Red Hat-based system try the following:
+On a Fedora or Fedora-based system try the following:
    sudo dnf clean all
    sudo dnf makecache
 
@@ -167,8 +167,7 @@ Verwijder ~/snap
 VM SIZE
 =======
 Server   20GB
-Desktop  30GB
-Kali     40GB
+Desktop  40GB (incl. Workstation)
 
 
 VERIFYING SHIM SBAT DATA / SBAT SELF-CHECK FAILED: SECURITY POLICY VIOLATION
@@ -204,7 +203,7 @@ Login shell start sourcing in te following order:
 /etc/profile
 /etc/profile.d/*.sh
 $HOME/.profile       (Not if ~/.bash_profile or ~/.bash_login exists.)
-$HOME/.bash_profile  (Red Hat, CentOS en Fedora ipv ~/.profile)
+$HOME/.bash_profile  (Fedora ipv ~/.profile)
 $HOME/.bashrc
 NOTE:
 $HOME/.profile is sourced by Grafical Display Managers (GDM / LightDM, like
